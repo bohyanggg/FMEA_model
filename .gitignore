@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+.python-version
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Training data
+train/
+test/
